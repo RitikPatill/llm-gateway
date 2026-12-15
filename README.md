@@ -1,5 +1,9 @@
 # LLM Gateway — Semantic Cache & Smart Router
 
+
+> **Video walkthrough:** https://youtu.be/GIJ7_KWX_2w
+> **60-second overview:** https://youtu.be/8sF79XnIt8g
+
 > A local OpenAI-compatible proxy that semantically caches responses and routes prompts to cheaper models when safe to do so.
 
 ![LLM Gateway demo](demo/demo.gif)
